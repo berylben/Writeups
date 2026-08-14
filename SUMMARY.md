@@ -9,6 +9,7 @@
   * [NAX](tryhackme/2025/nax.md)
   * [Wonderland](tryhackme/2025/wonderland.md)
 * [2026](tryhackme/2026.md)
+* [The Marketplace](tryhackme/the-marketplace.md)
 * [W1seGuy](tryhackme/w1seguy.md)
 * [Easy Peasy](tryhackme/easy-peasy/README.md)
   * [Page 1](tryhackme/easy-peasy/page-1.md)
