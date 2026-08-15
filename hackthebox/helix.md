@@ -397,3 +397,28 @@ And when we try to open the pdf it requires a password
 
 To get the password, we first convert the file to a hash, or rather extract the hash form the pdf an use john the ripper to crack the hash
 
+<figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+
+To see which processes run as root
+
+```js
+sudo -l
+Matching Defaults entries for operator on helix:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty
+
+User operator may run the following commands on helix:
+    (root) NOPASSWD: /usr/local/sbin/helix-maint-console
+```
+
+To confirm where the process i running&#x20;
+
+```
+Operator@helix:~$ ss -lntp |grep  48
+LISTEN 0      100             127.0.0.1:4840       0.0.0.0:*          
+
+```
+
+So we do a local port forwarding
+
+```
+```
