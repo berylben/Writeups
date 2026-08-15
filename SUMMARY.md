@@ -20,5 +20,6 @@
   * [Brutus](hackthebox/editor/brutus.md)
   * [RomCom](hackthebox/editor/romcom.md)
 * [2026](hackthebox/2026.md)
+* [Helix](hackthebox/helix.md)
 * [Flag command](hackthebox/flag-command.md)
 * [Spookifier](hackthebox/spookifier.md)
