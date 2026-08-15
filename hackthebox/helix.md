@@ -390,3 +390,10 @@ user.txt
 When we open the png file
 
 <figure><img src="../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+
+And when we try to open the pdf it requires a password
+
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+
+To get the password, we first convert the file to a hash, or rather extract the hash form the pdf an use john the ripper to crack the hash
+
