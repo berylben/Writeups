@@ -418,7 +418,53 @@ LISTEN 0      100             127.0.0.1:4840       0.0.0.0:*
 
 ```
 
+```
+ss -lntp 
+State    Recv-Q    Send-Q            Local Address:Port        Peer Address:Port   Process   
+LISTEN   0         511                     0.0.0.0:80               0.0.0.0:*                
+LISTEN   0         50                    127.0.0.1:45819            0.0.0.0:*                
+LISTEN   0         128                     0.0.0.0:22               0.0.0.0:*                
+LISTEN   0         100                   127.0.0.1:4840             0.0.0.0:*                
+LISTEN   0         128                   127.0.0.1:8081             0.0.0.0:*                
+LISTEN   0         50                    127.0.0.1:8080             0.0.0.0:*                
+LISTEN   0         4096              127.0.0.53%lo:53               0.0.0.0:*                
+LISTEN   0         128                        [::]:22                  [::]:*                
+LISTEN   0         50           [::ffff:127.0.0.1]:41091                  *:*
+```
+
 So we do a local port forwarding
 
 ```
+ssh -i operator.key -L 4840:127.0.0.1:4840 operator@helix.htb
 ```
+
+We clone the open gui tool from github [here](https://github.com/freeopcua/opcua-client-gui) and run it&#x20;
+
+<figure><img src="../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+
+We add `/helix`  and then we connect
+
+<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+
+We change mode from Normal to Maintenance
+
+<figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+
+And visiting port 8081 we see the mode has changed from Normal to Maintenance
+
+<figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+
+We change the testmode override to true
+
+<figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+
+Wevcahnged the test value to 12
+
+<figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+
+Now we can run the command as sudo and we get the  root.txt
+
+<figure><img src="../.gitbook/assets/image (21).png" alt=""><figcaption></figcaption></figure>
+
