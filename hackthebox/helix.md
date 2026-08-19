@@ -432,10 +432,12 @@ LISTEN   0         128                        [::]:22                  [::]:*
 LISTEN   0         50           [::ffff:127.0.0.1]:41091                  *:*
 ```
 
-So we do a local port forwarding
+So we do a local port forwarding for both port 4840 and 8081
 
 ```
 ssh -i operator.key -L 4840:127.0.0.1:4840 operator@helix.htb
+ssh -i operator.key -L 8081:127.0.0.1:8081 operator@helix.htb
+
 ```
 
 We clone the open gui tool from github [here](https://github.com/freeopcua/opcua-client-gui) and run it&#x20;
