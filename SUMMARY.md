@@ -18,6 +18,7 @@
 
 * [2025](hackthebox/editor/README.md)
   * [Brutus](hackthebox/editor/brutus.md)
+  * [Business Impact analysis](hackthebox/editor/business-impact-analysis.md)
   * [RomCom](hackthebox/editor/romcom.md)
 * [2026](hackthebox/2026.md)
 * [Helix](hackthebox/helix.md)
